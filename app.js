@@ -238,7 +238,7 @@ function formatValue(value) {
 function formatNumber(value) {
   if (isMissing(value)) return "null";
   if (typeof value === "number") {
-    return value.toLocaleString("zh-CN", { maximumFractionDigits: 0 });
+    return value.toLocaleString("zh-CN", { maximumFractionDigits: 0, useGrouping: false });
   }
   return String(value);
 }
