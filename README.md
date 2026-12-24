@@ -92,7 +92,7 @@ python -m http.server 8000
 图2使用报告表7“总专利”列的调节效应回归结果：
 
 - 回归模型：`reghdfe lnY level_c resil_c inter 控制变量, absorb(city year) vce(cluster city)`
-- 样本量：2,834；聚类数：215
+- 样本量：2834；聚类数：215
 - 交互项系数：0.009381（标准误 0.005268，p = 0.076，10% 显著性水平）
 - 低韧性条件：`resil_c` 的 P25 = -0.190788
 - 高韧性条件：`resil_c` 的 P75 = 0.289125
