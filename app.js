@@ -12,7 +12,7 @@ const VARIABLES = [
     label: "人工智能发展水平",
     category: "核心解释变量",
     badge: "core",
-    description: "城市人工智能企业数量的对数值",
+    description: "城市人工智能企业数量加 1 取自然对数",
   },
   {
     key: "lnY",
@@ -131,7 +131,7 @@ const VARIABLES = [
     label: "普及率变化×邮电业务量",
     category: "工具变量",
     badge: "instrument",
-    description: "全国互联网普及率同比变化 × 1984 年邮电业务总量",
+    description: "全国互联网普及率同比变化 × 1984 年邮电业务总量（取对数）",
   },
   {
     key: "citycd",
